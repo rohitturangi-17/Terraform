@@ -1,0 +1,17 @@
+# Local directory for data tracking
+.terraform/
+
+# Ignore override files
+*.override.tf
+*.override.tf.json
+
+# Include tfvars if they contain sensitive data/secrets
+*.tfvars
+*.tfvars.json
+
+# Ignore local state files (Use remote backends for sharing state)
+*.tfstate
+*.tfstate.*
+
+# Ignore crash logs
+crash.log
